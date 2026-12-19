@@ -171,7 +171,6 @@ flowchart LR
 
 <br>
 
-<p align="center"><b>You can hire me :)</b><br>
-<a href="mailto:linuxisbetter@tutamail.com">linuxisbetter@tutamail.com</a></p>
+<p align="center"><a href="mailto:linuxisbetter@tutamail.com">linuxisbetter@tutamail.com</a></p>
 
 <p align="center"><sub>🗺️ Built on open data · shared as open source · made in Baden-Württemberg</sub></p>
